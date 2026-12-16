@@ -120,7 +120,7 @@ test('a fast open-then-close does not flash the overlay back visible', async ({ 
 // the path every shared URL, bookmark and crawler takes — and it was missing
 // openRoute's .focus() call entirely, so the dialog opened with focus still on
 // <body>. No test covered that path, which is why it shipped.
-for (const path of ['/cv/', '/writing/from-frontend-to-platform/', '/projects/homelab/']) {
+for (const path of ['/cv/', '/writing/building-with-claude-code/', '/projects/homelab/']) {
   test(`deep link to ${path} moves focus into the dialog`, async ({ page }) => {
     await page.goto(path);
     const overlay = page.locator('#lk-overlay');
@@ -198,4 +198,12 @@ test('CV print button fires window.print() without a CSP violation', async ({ pa
 
   expect(await page.evaluate(() => (window as any).__printed)).toBe(true);
   expect(cspErrors).toEqual([]);
+});
+
+test('the retired career post redirects to about', async ({ request }) => {
+  for (const path of ['/writing/from-frontend-to-platform', '/writing/from-frontend-to-platform/']) {
+    const res = await request.get(path, { maxRedirects: 0 });
+    expect(res.status()).toBe(301);
+    expect(res.headers().location).toBe('/about/');
+  }
 });

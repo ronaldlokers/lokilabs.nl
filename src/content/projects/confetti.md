@@ -4,7 +4,7 @@ description: "Self-hosted project management for small teams and solo developers
 tech: ["typescript", "vue", "nuxt", "postgresql", "drizzle", "tailwind", "docker"]
 repo: "https://github.com/ronaldlokers/confetti"
 badge: "daily use"
-order: 5
+order: 0
 screenshot: /assets/projects/confetti.png
 ---
 
@@ -34,7 +34,9 @@ play, without the process that usually comes attached.
 - **History you can trust**: every change appends an immutable event in the
   same database transaction, which is what powers the activity timeline
 - **Keyboard first**: shortcuts, visible focus, and light and dark themes
-  that meet WCAG 2.2 AA contrast
+  that meet WCAG 2.2 AA contrast, with axe checking the main pages
+- **Tested where it breaks**: browser tests run against a deliberately slow
+  API, so timing bugs fail on my machine instead of once in a while on CI
 - **Boring to operate**: migrations on start, a health endpoint, OpenID
   Connect sign-in, and backups with plain `pg_dump`
 

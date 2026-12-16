@@ -4,7 +4,7 @@ description: "GitOps-managed Kubernetes cluster on Raspberry Pi CM5 — run like
 tech: ["kubernetes", "k3s", "fluxcd", "longhorn", "metallb", "prometheus", "grafana"]
 repo: "https://github.com/ronaldlokers/homelab"
 badge: "production"
-order: 0
+order: 25
 featured: true
 screenshot: /assets/projects/homelab.png
 ---
@@ -22,5 +22,5 @@ A multi-node Kubernetes homelab that refuses to behave like a homelab.
 - **Observability**: Prometheus and Grafana with dashboards and alerting
 - **Renovate** keeps every chart and image current via automated PRs
 
-This is where the platform engineering pivot lives in practice: every concept
-I want to learn gets deployed, monitored, broken, and fixed here first.
+This is where I learn what happens after the merge: every concept I want to
+learn gets deployed, monitored, broken, and fixed here first.

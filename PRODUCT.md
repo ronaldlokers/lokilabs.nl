@@ -9,15 +9,14 @@ web
 ## Users
 
 **Primary: hiring managers, recruiters, and engineering leads screening Ronald
-Lokers for a platform or DevOps engineering role.** They arrive from a CV, a
+Lokers for a senior frontend engineer role.** They arrive from a CV, a
 LinkedIn profile, or an application, spend a few minutes, and are deciding
-whether to reply. They need to resolve one doubt fast: 15 years of
-TypeScript/frontend is on paper — can he actually do platform work?
+whether to reply. They need to resolve one doubt fast: after a career break
+since dec 2024, is the frontend work still current and senior?
 
 **Secondary: engineering peers** arriving from a post, a repo link, or a
 social share. They are not hiring; they are reading for the technical
-substance (Kubernetes on Raspberry Pi CM5, GitOps, observability, terminal
-tooling) and decide whether Ronald is worth following.
+substance (Vue/Nuxt apps, building with AI, the homelab, terminal tooling) and decide whether Ronald is worth following.
 
 Both audiences are real. When their needs conflict, the hiring decision wins.
 
@@ -33,19 +32,20 @@ Readership and reputation are supporting outcomes, not the goal.
 
 ## Positioning
 
-A frontend engineer in a deliberate, evidenced transition to platform
-engineering — not a claim, a paper trail. The differentiator a neighbouring
-portfolio cannot truthfully copy is the combination:
+A senior frontend engineer who can also run what they build. LinkedIn tells the
+same story; keep the two consistent. The combination is the differentiator:
 
-- 15+ years of shipped frontend at real scale (Coolblue through explosive
-  growth, Mendix Studio's Page Editor used by thousands of developers, Oliver
-  IT consultancy);
-- a homelab run like production, not like a demo — a three-node HA Raspberry
-  Pi CM5 Kubernetes cluster, FluxCD GitOps, full Prometheus/Grafana
-  observability, public repo;
-- the site itself as an artifact of the same discipline — Cloudflare Workers,
-  cron-refreshed live GitHub ticker, healthcheck endpoint, CSP reporting,
-  branch protection with required CI.
+- 16+ years of JavaScript and TypeScript at real scale (Coolblue through
+  explosive growth, Mendix Studio's Page Editor used by thousands of
+  developers, Oliver IT consultancy);
+- recent, public frontend work: Confetti, in Vue, Nuxt and TypeScript, tested
+  with Vitest and Playwright, WCAG 2.2 AA, in daily use;
+- a solid DevOps foundation as the bonus, never the headline: a three-node HA
+  Kubernetes homelab with GitOps and monitoring, and this site's own CI,
+  healthcheck and CSP reporting.
+
+The time since dec 2024 is a career break to recover, also used to broaden
+skills. It is not presented as a career switch.
 
 Voice: terminal-nerd playful. Lowercase, prompt lines, dry humour, no
 corporate-portfolio gloss. Hero commitment: "Do it twice? I'll automate it."
@@ -110,12 +110,12 @@ Real, shipped, and usable:
   — Coolblue, Mendix, Oliver IT, Redhotminute, medianerds, Pixel Reclame,
   Crea10. Leaf Boox and MODx forum moderation are deliberately excluded.
 - Seven projects with screenshots (`src/content/projects/`, assets in
-  `public/assets/projects/`): homelab, confetti, dotfiles, lokilabs-nl, sugarrush,
-  walkfit, zenith.
-- Four writing posts (`src/content/writing/`) on blood glucose in the
-  terminal, building with Claude Code, frontend → platform, and three control
-  planes on Raspberry Pi.
-- Public repos, including `github.com/ronaldlokers/homelab`.
+  `public/assets/projects/`): confetti, walkfit, zenith, homelab, sugarrush,
+  dotfiles, lokilabs-nl.
+- Three writing posts (`src/content/writing/`) on blood glucose in the
+  terminal, building with Claude Code, and three control planes on Raspberry
+  Pi. "From frontend to platform" is offline (`draft`) and redirects to about.
+- Public repos, including `github.com/ronaldlokers/confetti` and `homelab`.
 - Live GitHub commit activity via the ticker.
 - A homelab architecture diagram (`src/assets/diagrams/homelab-architecture.mmd`).
 
@@ -126,7 +126,7 @@ in the content, certifications, and any live homelab telemetry.
 ## Product Principles
 
 1. **Answer the doubt in the first viewport.** The screening visitor's
-   question is "can a frontend guy do platform work?" Every surface either
+   question is "is this a strong, current senior frontend engineer?" Every surface either
    answers it or gets out of the way.
 2. **Evidence over adjectives.** Repos, diagrams, commits, and named outcomes
    carry the claim. Nothing gets asserted that a link cannot back.

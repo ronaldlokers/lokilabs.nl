@@ -492,6 +492,9 @@
 
 /* ---------- mobile ---------- */
 @media (max-width: 680px) {
+  /* The role badge and the first proof fact are wider than a 320px screen. */
+  .lk-contact-label { flex-wrap: wrap; }
+  .lk-open-badge, .lk-hero-ev .f { white-space: normal; }
   .lk-nav { padding: calc(10px + env(safe-area-inset-top)) 14px 10px; }
   .lk-navlinks { gap: 13px; font-size: 11px; }
   /* was 6px 10px — a 33x30px tap target for the highest-value action on the

@@ -7,7 +7,7 @@ export async function GET(context: APIContext) {
     .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
   return rss({
     title: 'lokilabs',
-    description: 'Posts by Ronald Lokers on platform engineering, automation, and shipping side projects.',
+    description: 'Posts by Ronald Lokers on building with AI, running a homelab, and shipping side projects.',
     site: context.site!,
     items: posts.map((post) => ({
       title: post.data.title,

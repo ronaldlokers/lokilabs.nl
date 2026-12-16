@@ -104,9 +104,9 @@ async function handleTicker(env, ctx) {
 // auth: it's just aggregate counts, low stakes for a personal site, and
 // this keeps it a one-visit check rather than a login flow to build.
 // 'repo' is the evidence signal: a click through to a project's source, most
-// importantly the homelab repo. Without it the funnel counted conversions and
+// importantly the confetti repo. Without it the funnel counted conversions and
 // generic profile links but never whether a visitor actually touched the thing
-// that answers "can a frontend engineer do platform work?" — so a CV open by
+// that answers "is the recent frontend work any good?" — so a CV open by
 // someone who read the evidence looked identical to one by someone who didn't.
 // 'print' is the CV's own print/save-PDF button, which is what a screener
 // clicks when they intend to forward it internally.

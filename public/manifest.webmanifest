@@ -1,7 +1,7 @@
 {
   "name": "lokilabs — Ronald Lokers",
   "short_name": "lokilabs",
-  "description": "Platform engineering notebook of Ronald Lokers.",
+  "description": "Portfolio, writing and CV of Ronald Lokers, senior frontend engineer.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
