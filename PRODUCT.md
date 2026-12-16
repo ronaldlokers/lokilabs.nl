@@ -109,8 +109,8 @@ Real, shipped, and usable:
 - Work history with named employers and concrete outcomes (`src/data/history.ts`)
   — Coolblue, Mendix, Oliver IT, Redhotminute, medianerds, Pixel Reclame,
   Crea10. Leaf Boox and MODx forum moderation are deliberately excluded.
-- Six projects with screenshots (`src/content/projects/`, assets in
-  `public/assets/projects/`): homelab, dotfiles, lokilabs-nl, sugarrush,
+- Seven projects with screenshots (`src/content/projects/`, assets in
+  `public/assets/projects/`): homelab, confetti, dotfiles, lokilabs-nl, sugarrush,
   walkfit, zenith.
 - Four writing posts (`src/content/writing/`) on blood glucose in the
   terminal, building with Claude Code, frontend → platform, and three control
