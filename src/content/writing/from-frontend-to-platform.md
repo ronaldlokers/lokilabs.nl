@@ -3,6 +3,8 @@ title: "from frontend to platform"
 description: "Fifteen years of building UIs taught me I like the pipelines behind them more. So I switched."
 pubDate: 2026-07-20
 tags: ["career", "platform-engineering"]
+# Offline: argues for platform roles. URL redirects to /about/ (public/_redirects).
+draft: true
 ---
 
 Fifteen years of frontend and fullstack work — Coolblue, Mendix, Oliver IT —

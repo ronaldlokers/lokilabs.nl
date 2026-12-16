@@ -277,7 +277,7 @@ A warm three-role palette: paper to read on, violet to light it, ember to signal
 - **Ember Hover** (`#FF7A3D`): the brightened hover state of every primary
   button. Ember only ever gets *lighter* on hover, never darker.
 - **Badge Border** (`#FF8A50`) and **Badge Text** (`#FFB98F`): the two lifted
-  ember tints that make the "open to new roles" pill legible on deep violet.
+  ember tints that make the "open to senior frontend engineer roles" pill legible on deep violet.
 
 ### Secondary
 
@@ -486,7 +486,7 @@ flat on hover; they respond with background and border changes instead.
 Rounding is soft but never pill-shaped, with one exception. The scale runs 4px
 (inline code), 5px (badges, chips, tag pills), 7px (taskbar chips), 8px (buttons
 and the nav CTA), 10px (post rows, code blocks, images), 14px (terminal windows,
-project cards, the overlay panel), 20px (the "open to new roles" status badge —
+project cards, the overlay panel), 20px (the "open to senior frontend engineer roles" status badge —
 the only true pill), and 50% (traffic lights and status dots).
 
 Borders are hairline and warm: 1px `#DCD6D1`/`#E7E1D9` on paper, 1px `#DAD2C6`
@@ -542,7 +542,7 @@ decoration and are `aria-hidden`.
   both appear together.
 - **Skill chip:** solid Signal Violet with Paper text, 5px radius — used only in
   the CV where chips are content, not metadata.
-- **Status badge (on violet):** the "open to new roles" pill — 20px radius, 1px
+- **Status badge (on violet):** the "open to senior frontend engineer roles" pill — 20px radius, 1px
   `#FF8A50` border, `rgba(40,15,76,0.5)` ground, `#FFB98F` text, led by an
   8px Ember dot pulsing on a 2s ease-in-out loop. Hover fills it solid Ember.
 

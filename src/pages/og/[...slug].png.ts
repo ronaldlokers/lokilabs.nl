@@ -4,8 +4,8 @@ import { renderOgImage, type OgCard } from '../../lib/og';
 
 const staticCards: Record<string, OgCard> = {
   home: { title: "Do it twice? I'll automate it" },
-  about: { title: 'About Ronald Lokers', tags: ['platform engineering', 'kubernetes', 'gitops'] },
-  cv: { title: 'CV — Ronald Lokers', tags: ['open to platform / devops roles'] },
+  about: { title: 'About Ronald Lokers', tags: ['senior frontend engineer', 'typescript', 'vue', 'react'] },
+  cv: { title: 'CV — Ronald Lokers', tags: ['open to senior frontend engineer roles'] },
   projects: { title: 'Projects' },
   writing: { title: 'Writing' },
   privacy: { title: 'Privacy — lokilabs' },

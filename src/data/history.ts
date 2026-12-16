@@ -11,27 +11,27 @@ export type Job = {
 export const jobs: Job[] = [
   {
     when: 'dec 2024 → now',
-    role: 'Career switch → platform engineering',
-    tag: 'independent · homelab',
-    desc: 'A health break turned pivot: retraining started dec 2024, full-time on platform work since mid-2025. Built a multi-node Kubernetes cluster (Raspberry Pi CM5) run like production — GitOps with FluxCD, full Prometheus/Grafana observability. Fully cleared and eager to get back to work.',
+    role: 'Career break',
+    tag: 'recovery · own projects',
+    desc: 'A break to recover, also used to broaden my skills. Built Confetti, an open source project-management app in Vue, Nuxt and TypeScript, with AI as a daily development partner; tested with Vitest and Playwright. Also built a multi-node Kubernetes cluster run like production, with GitOps and Prometheus/Grafana monitoring. Fully recovered and ready to get back to work.',
   },
   {
     when: 'may 2024 → nov 2024',
     role: 'Consultant · Software Engineer',
     org: 'Oliver IT',
-    desc: 'Full-stack internal applications for enterprise clients — Node.js, TypeScript, React; CI/CD pipelines with GitHub Actions.',
+    desc: 'Full-stack internal applications for enterprise clients in Node.js, TypeScript and React. Set up CI/CD pipelines with GitHub Actions and advised stakeholders on approach and technical choices.',
   },
   {
     when: '2019 → 2023',
     role: 'Senior Software Engineer',
     org: 'Mendix',
-    desc: "Mendix Studio's Page Editor — developer tooling at platform scale. Reusable React components used by thousands of developers; large TypeScript codebase; CI/CD with Jenkins and GitHub Actions.",
+    desc: "Mendix Studio's Page Editor, used by thousands of developers worldwide. Designed and built reusable React components that customers use as building blocks for their apps, in a large TypeScript codebase. Contributed to component architecture across teams, worked within the design system and closely with design and product, and mentored junior engineers.",
   },
   {
     when: '2012 → 2019',
     role: 'Medior Front-end Developer',
     org: 'Coolblue',
-    desc: 'Webshop frontend through explosive growth (~20 to 100+ engineers). Cut frontend build times from 2m45s to seconds; led SMACSS CSS modularization; built a React + TypeScript customer-service tool.',
+    desc: 'Frontend of the webshops through explosive growth (~20 to 100+ engineers). Cut frontend build times from 2m45s to a few seconds; led the SMACSS modularization of the CSS; built a React + TypeScript customer-service tool; added a mobile view to a desktop-only site, later converted to mobile first; mentored junior engineers.',
   },
   {
     when: '2010 → 2012',
@@ -78,11 +78,14 @@ export const education: Education[] = [
 ];
 
 export const skills: string[] = [
-  'kubernetes (k3s)',
-  'gitops · fluxcd',
-  'docker',
-  'prometheus · grafana',
-  'linux (arch)',
+  'typescript · javascript',
+  'vue · nuxt · pinia',
+  'react · redux',
+  'component architecture · design systems',
+  'accessibility (wcag 2.2 aa)',
+  'vitest · playwright',
+  'node.js',
   'ci/cd — github actions · jenkins · teamcity',
-  'typescript · node.js · react',
+  'docker · kubernetes · gitops',
+  'prometheus · grafana',
 ];
