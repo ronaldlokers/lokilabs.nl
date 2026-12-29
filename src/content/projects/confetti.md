@@ -12,7 +12,7 @@ screenshot: /assets/projects/confetti.png
 
 An open source project-management app that runs on your own server: one
 container plus PostgreSQL. An ordered backlog, a clear board, and a REST API
-on the same footing as the UI. MIT licensed, with images for amd64 and arm64.
+and MCP server on the same footing as the UI. MIT licensed, with images for amd64 and arm64.
 
 I use it daily, running on [my Kubernetes homelab](/projects/homelab/).
 
@@ -29,12 +29,19 @@ play, without the process that usually comes attached.
 - **Kanban or sprints**: let one section feed the board, or plan sprints and
   decide where unfinished work goes when one completes
 - **API first-class**: the web UI uses the same `/api/v1` routes as everyone
-  else, so scripts and AI agents work on the same cards, with tokens scoped
-  to read or write per project
+  else, documented with OpenAPI, so scripts work on the same cards, with
+  tokens scoped to read or write per project
+- **Made for AI agents**: an MCP server for Claude Code, Codex and Cursor,
+  and agents can be project members with their own role and history
+- **Teams**: shared projects with Owner, Member and Viewer roles, invite
+  links, assignees, mentions, notifications and live updates
+- **GitHub**: pull requests that name a card link to it, show their checks
+  and review, and can move the card when opened or merged
 - **History you can trust**: every change appends an immutable event in the
   same database transaction, which is what powers the activity timeline
 - **Keyboard first**: shortcuts, visible focus, and light and dark themes
-  that meet WCAG 2.2 AA contrast, with axe checking the main pages
+  that meet WCAG 2.2 AA contrast, including colour-blind friendly ones, with
+  axe checking the main pages
 - **Tested where it breaks**: browser tests run against a deliberately slow
   API, so timing bugs fail on my machine instead of once in a while on CI
 - **Boring to operate**: migrations on start, a health endpoint, OpenID
@@ -42,9 +49,10 @@ play, without the process that usually comes attached.
 
 ## The constraints
 
-V1 is small on purpose. Projects belong to one person, the board has three
-fixed statuses, and there are no comments yet. The roadmap has members,
-configurable statuses and an MCP server on it; the first release had to be
-useful without them.
+The first release was small on purpose: one owner per project, three fixed
+statuses, no comments. It had to be useful without the rest. Members,
+configurable statuses, comments and the MCP server came after. It still has
+limits: GitHub is the only connector, roles are fixed, and Confetti sends no
+email.
 
 Built with Claude Code.
